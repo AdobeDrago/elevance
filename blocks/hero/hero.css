@@ -73,3 +73,229 @@
     padding: 56px 32px;
   }
 }
+
+/* Blue Medicare Advantage (grs-provider) home hero */
+
+/* selectors only ever compete with the shared hero rules above (never on the same page) */
+/* stylelint-disable no-descending-specificity */
+body.grs-provider main > .section.hero-container {
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+body.grs-provider main > .section.hero-container + .section {
+  margin-top: 0;
+}
+
+body.grs-provider .hero.block {
+  box-sizing: border-box;
+  display: block;
+  min-height: 20rem;
+  padding: 34.6436vw 0 0;
+  background: none;
+}
+
+body.grs-provider .hero.block > div:first-child,
+body.grs-provider .hero.block picture {
+  inset: 0 0 auto;
+}
+
+body.grs-provider .hero.block img {
+  display: block;
+  height: auto;
+  object-fit: initial;
+}
+
+body.grs-provider .hero.block > div:last-child {
+  max-width: none;
+  padding: 0 20px;
+}
+
+body.grs-provider .hero.block > div:last-child > div {
+  max-width: none;
+  border-radius: 0;
+  padding: 16px 0 0;
+  background: none;
+  box-shadow: none;
+}
+
+body.grs-provider .hero.block h1 {
+  position: relative;
+  margin: 0;
+  padding-bottom: 16px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+body.grs-provider .hero.block h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 5px;
+  background-color: var(--brand-blue);
+}
+
+body.grs-provider .hero.block .hero-copy {
+  margin-top: 16px;
+  border-radius: 5px;
+  padding: 16px 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 20px rgb(0 0 0 / 15%);
+}
+
+body.grs-provider .hero.block .hero-copy > * {
+  margin: 0;
+}
+
+body.grs-provider .hero.block .hero-copy > * + * {
+  margin-top: 20px;
+}
+
+body.grs-provider .hero.block .hero-copy p {
+  color: var(--text-color);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+body.grs-provider .hero.block .hero-copy a.button:any-link {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 5px;
+  padding: 8px;
+  background-color: var(--brand-blue);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+body.grs-provider .hero.block .hero-copy a.button:hover,
+body.grs-provider .hero.block .hero-copy a.button:focus {
+  background-color: #004b6b;
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (width >= 480px) {
+  body.grs-provider .hero.block > div:last-child {
+    padding: 0 24px;
+  }
+
+  body.grs-provider .hero.block > div:last-child > div {
+    padding-top: 32px;
+  }
+
+  body.grs-provider .hero.block h1 {
+    padding-bottom: 20px;
+    line-height: 42px;
+  }
+
+  body.grs-provider .hero.block h1::after {
+    width: 70px;
+  }
+
+  body.grs-provider .hero.block .hero-copy {
+    margin-top: 32px;
+    padding: 32px;
+  }
+
+  body.grs-provider .hero.block .hero-copy > * + * {
+    margin-top: 24px;
+  }
+
+  body.grs-provider .hero.block .hero-copy p,
+  body.grs-provider .hero.block .hero-copy a.button:any-link {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  body.grs-provider .hero.block .hero-copy a.button:any-link {
+    padding: 16px;
+  }
+}
+
+@media (width >= 768px) {
+  body.grs-provider main > .section.hero-container {
+    margin-bottom: 48px;
+  }
+
+  body.grs-provider .hero.block {
+    min-height: 34.6436vw;
+    padding-top: 0;
+  }
+
+  body.grs-provider .hero.block > div:last-child {
+    padding: 0 30px;
+  }
+
+  body.grs-provider .hero.block > div:last-child > div {
+    width: 66%;
+    padding-top: 48px;
+  }
+
+  body.grs-provider .hero.block h1 {
+    color: #fff;
+  }
+
+  body.grs-provider .hero.block .hero-copy > * + * {
+    margin-top: 32px;
+  }
+
+  body.grs-provider .hero.block .hero-copy a.button:any-link {
+    display: inline-block;
+    width: auto;
+    padding: 16px 32px;
+  }
+}
+
+@media (width >= 801px) {
+  body.grs-provider .hero.block h1 {
+    font-size: 32px;
+  }
+}
+
+@media (width >= 992px) {
+  body.grs-provider .hero.block > div:last-child > div {
+    padding-top: 64px;
+  }
+
+  body.grs-provider .hero.block h1 {
+    line-height: 56px;
+  }
+
+  body.grs-provider .hero.block h1::after {
+    width: 90px;
+  }
+
+  body.grs-provider .hero.block .hero-copy {
+    margin-top: 48px;
+    padding: 40px 64px 32px 32px;
+  }
+}
+
+@media (width >= 1025px) {
+  body.grs-provider .hero.block h1 {
+    font-size: 40px;
+    font-weight: 500;
+  }
+}
+
+@media (width >= 1140px) {
+  body.grs-provider .hero.block > div:last-child {
+    max-width: 1200px;
+  }
+
+  body.grs-provider .hero.block > div:last-child > div {
+    width: 50%;
+  }
+}
