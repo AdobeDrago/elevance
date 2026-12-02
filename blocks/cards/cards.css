@@ -70,3 +70,167 @@
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+/* Blue Medicare Advantage (grs-provider) quick links */
+
+/* selectors only ever compete with the shared cards rules above (never on the same page) */
+/* stylelint-disable no-descending-specificity */
+body.grs-provider main > .section.cards-container:has(> .cards-wrapper:only-child) {
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+body.grs-provider main > .section.cards-container:has(> .cards-wrapper:only-child) + .section {
+  margin-top: 0;
+}
+
+body.grs-provider .cards-wrapper:has(> .cards-text-only) {
+  max-width: none;
+  padding: 0;
+}
+
+body.grs-provider .cards.cards-text-only {
+  box-sizing: border-box;
+  padding: 8px 20px 32px;
+  background-color: #fafafa;
+}
+
+body.grs-provider .cards.cards-text-only > ul {
+  display: block;
+}
+
+body.grs-provider .cards.cards-text-only > ul > li {
+  margin-top: 26px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+
+body.grs-provider .cards.cards-text-only .cards-card-body a:any-link {
+  display: block;
+  position: relative;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0 0 0 32px;
+  background: none;
+  color: var(--brand-blue);
+  font-family: var(--body-font-family);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: left;
+  text-decoration: none;
+}
+
+body.grs-provider .cards.cards-text-only .cards-card-body a:hover {
+  background: none;
+  color: #004b6b;
+  text-decoration: none;
+}
+
+body.grs-provider .cards.cards-text-only .icon {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  background-color: #929292;
+  mask: none center / 100% 100% no-repeat;
+}
+
+body.grs-provider .cards.cards-text-only a:hover .icon {
+  background-color: #004b6b;
+}
+
+body.grs-provider .cards.cards-text-only .icon img {
+  display: none;
+}
+
+/* the source glyph is 4% wider than its 1em box (it overflows to the right) */
+body.grs-provider .cards.cards-text-only .icon-availity {
+  width: calc(18px * 1.04);
+  mask-image: url('../../icons/availity.svg');
+}
+
+body.grs-provider .cards.cards-text-only .icon-checkmark {
+  mask-image: url('../../icons/checkmark.svg');
+}
+
+body.grs-provider .cards.cards-text-only .icon-checklist {
+  mask-image: url('../../icons/checklist.svg');
+}
+
+body.grs-provider .cards.cards-text-only .icon-laptop {
+  mask-image: url('../../icons/laptop.svg');
+}
+
+@media (width >= 480px) {
+  body.grs-provider main > .section.cards-container:has(> .cards-wrapper:only-child) {
+    margin-bottom: 48px;
+  }
+
+  body.grs-provider .cards.cards-text-only {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  body.grs-provider .cards.cards-text-only .cards-card-body a:any-link {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 768px) {
+  body.grs-provider .cards.cards-text-only {
+    padding-right: 30px;
+    padding-left: 30px;
+  }
+}
+
+@media (width >= 992px) {
+  body.grs-provider main > .section.cards-container:has(> .cards-wrapper:only-child) {
+    margin-bottom: 96px;
+  }
+
+  body.grs-provider .cards.cards-text-only {
+    padding-top: 0;
+    padding-bottom: 0;
+    background-color: transparent;
+  }
+
+  body.grs-provider .cards.cards-text-only > ul {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  body.grs-provider .cards.cards-text-only > ul > li {
+    margin: 16px 0;
+  }
+
+  body.grs-provider .cards.cards-text-only .cards-card-body a:any-link {
+    padding-left: 36px;
+    font-size: 18px;
+  }
+
+  body.grs-provider .cards.cards-text-only .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  body.grs-provider .cards.cards-text-only .icon-availity {
+    width: calc(24px * 1.04);
+  }
+}
+
+@media (width >= 1140px) {
+  body.grs-provider .cards.cards-text-only {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
