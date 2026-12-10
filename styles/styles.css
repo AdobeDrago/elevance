@@ -891,3 +891,171 @@ body.grs-provider main .icon.icon-circle-chevron-right img {
     margin: 0 auto;
   }
 }
+
+/* ---- Blue Medicare Advantage (grs-provider): call to action */
+body.grs-provider main > .section:has(> .default-content-wrapper > p:first-child > picture):has(> .default-content-wrapper > p.button-container:last-child) {
+  margin: 0;
+  padding: 26px 20px 32px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > p:first-child > picture):has(> .default-content-wrapper > p.button-container:last-child) + .section:not(:has(*)) {
+  margin: 0;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) {
+  box-sizing: border-box;
+  position: relative;
+  max-width: none;
+  border: 1px solid #dcdcdc;
+  border-radius: 5px;
+  padding: 32px 24px;
+  color: var(--text-color);
+  text-align: center;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > p:first-child {
+  position: absolute;
+  top: calc(35px * -0.75 - 1px);
+  left: 50%;
+  width: 35px;
+  height: 35px;
+  margin: 0;
+  transform: translateX(-50%);
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > p:first-child img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 {
+  margin: 0 0 16px;
+  font-family: var(--heading-font-family);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 + p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > p.button-container {
+  margin: 0;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) a.button:any-link {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 5px;
+  padding: 8px;
+  background-color: var(--brand-blue);
+  color: #fff;
+  font-family: var(--body-font-family);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) a.button:hover {
+  background-color: #004b6b;
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (width >= 480px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > p:first-child > picture):has(> .default-content-wrapper > p.button-container:last-child) {
+    padding: 34px 24px 48px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) {
+    padding: 48px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > p:first-child {
+    top: calc(45px * -0.75 - 1px);
+    width: 45px;
+    height: 45px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 {
+    margin-bottom: 24px;
+    line-height: 32px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 + p {
+    margin-bottom: 24px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 + p,
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) a.button:any-link {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) a.button:any-link {
+    padding: 16px;
+  }
+}
+
+@media (width >= 768px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > p:first-child > picture):has(> .default-content-wrapper > p.button-container:last-child) {
+    padding: 34px 30px 64px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) {
+    padding: 64px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 + p {
+    margin-bottom: 32px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) a.button:any-link {
+    display: inline-block;
+    width: auto;
+    padding: 16px 32px;
+  }
+}
+
+@media (width >= 801px) {
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 {
+    font-size: 22px;
+  }
+}
+
+@media (width >= 992px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > p:first-child > picture):has(> .default-content-wrapper > p.button-container:last-child) {
+    padding: 49px 30px 96px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) {
+    padding: 96px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > p:first-child {
+    top: calc(65px * -0.75 - 1px);
+    width: 65px;
+    height: 65px;
+  }
+
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) > h3 {
+    margin-bottom: 32px;
+  }
+}
+
+@media (width >= 1140px) {
+  body.grs-provider main .default-content-wrapper:has(> p:first-child > picture):has(> p.button-container:last-child) {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+}
