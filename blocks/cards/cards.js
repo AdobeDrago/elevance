@@ -16,5 +16,8 @@ export default function decorate(block) {
   // replace images with optimized versions
   ul.querySelectorAll('picture > img').forEach((img) => img.closest('picture').replaceWith(createOptimizedPicture(img.src, img.alt, false, [{ width: '750' }])));
 
+  // cards made only of text/links (no images), e.g. the grs-provider quick links
+  if (!ul.querySelector('.cards-card-image')) block.classList.add('cards-text-only');
+
   block.replaceChildren(ul);
 }
