@@ -698,6 +698,331 @@ body.north-carolina main .default-content-wrapper:has(> h2#provider-services) > 
   border: 0;
 }
 
+/* ---- Blue Medicare Advantage (grs-provider): page content (title section) */
+
+/* selectors only ever compete with other themes' content rules (never on the same page) */
+/* stylelint-disable no-descending-specificity */
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) {
+  margin: 0;
+  padding: 0 0 32px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) > div {
+  box-sizing: border-box;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(h1, h2, h3, h4, h5, h6) {
+  margin: 24px 0 16px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1 {
+  position: relative;
+  margin: 48px 0;
+  padding-bottom: 24px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1::after {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 5px;
+  background-color: var(--brand-blue);
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h2 {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h4 {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 25px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(p, ul, ol) {
+  margin: 0;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(p, ul, ol) + :is(p, ul, ol) {
+  margin-top: 20px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > p:last-of-type:not(:last-child),
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(ul, ol):last-of-type:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(ul, ol) {
+  padding-left: 1.125em;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > ul > li {
+  padding-left: 0.25em;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > ol > li {
+  padding-left: 0.5em;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper li + li {
+  margin-top: 8px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper li > :is(ul, ol) {
+  margin: 8px 0 0;
+  padding-left: 2em;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper img {
+  vertical-align: middle;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper :is(p, li) a:any-link {
+  font-weight: 700;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper :is(p, li) a:hover {
+  color: #004b6b;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper p.button-container > a.button:is([href$='-pdf' i], [href*='.pdf' i], :has(.icon-external-link-arrow)) {
+  display: inline;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  color: var(--link-color);
+  font-weight: 700;
+  line-height: inherit;
+  text-align: left;
+  white-space: normal;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper p.button-container > a.button:is([href$='-pdf' i], [href*='.pdf' i], :has(.icon-external-link-arrow)):hover {
+  background: none;
+  color: #004b6b;
+  text-decoration: underline;
+}
+
+/* :external-link-arrow: — source gicons arrow, drawn in the link color */
+body.grs-provider main .icon.icon-external-link-arrow {
+  width: 0.63em;
+  height: 0.63em;
+  margin-left: 0.4em;
+  vertical-align: -0.04em;
+  background-color: currentcolor;
+  mask: url('../icons/external-link-arrow.svg') center / 100% 100% no-repeat;
+}
+
+body.grs-provider main .icon.icon-external-link-arrow img {
+  display: none;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list {
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item {
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item + .pdf-list-item {
+  margin-top: 8px;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item > a:any-link {
+  display: inline-block;
+  position: relative;
+  padding-left: 21px;
+  font-weight: 700;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item > a:hover {
+  color: #004b6b;
+}
+
+body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item > a::before {
+  content: "";
+  position: absolute;
+  top: calc(4px + 0.0984em);
+  left: 0.211em;
+  width: 0.703em;
+  height: 0.921em;
+  background-color: currentcolor;
+  mask: url('../icons/file-pdf.svg') center / 100% 100% no-repeat;
+}
+
+@media (width >= 480px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) {
+    padding-bottom: 48px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) > div {
+    padding: 0 24px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: 32px;
+    margin-bottom: 24px;
+  }
+
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1 {
+    margin: 48px 0;
+    line-height: 42px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1::after {
+    width: 70px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h2 {
+    line-height: 36px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h3 {
+    line-height: 32px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h4 {
+    line-height: 28px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(p, ul, ol) + :is(p, ul, ol) {
+    margin-top: 24px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > p:last-of-type:not(:last-child),
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(ul, ol):last-of-type:not(:last-child) {
+    margin-bottom: 24px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list {
+    margin-top: 24px;
+  }
+}
+
+@media (width >= 768px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) {
+    padding-bottom: 64px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) > div {
+    padding: 0 30px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(p, ul, ol) + :is(p, ul, ol) {
+    margin-top: 32px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > p:last-of-type:not(:last-child),
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(ul, ol):last-of-type:not(:last-child) {
+    margin-bottom: 32px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper li + li,
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list-item + .pdf-list-item {
+    margin-top: 16px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper li > :is(ul, ol) {
+    margin-top: 16px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .pdf-list-wrapper .pdf-list {
+    margin-top: 32px;
+  }
+}
+
+@media (width >= 801px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1 {
+    font-size: 32px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h2 {
+    font-size: 24px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h3 {
+    font-size: 22px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h4 {
+    font-size: 20px;
+  }
+}
+
+@media (width >= 992px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) {
+    padding-bottom: 96px;
+  }
+
+  body.grs-provider main > .section:first-child:has(> .default-content-wrapper:first-child > h1:first-child) {
+    margin-top: -5px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: 48px;
+    margin-bottom: 32px;
+  }
+
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1 {
+    margin: 64px 0;
+    padding-bottom: 32px;
+    line-height: 56px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1::after {
+    width: 90px;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h2 {
+    line-height: 40px;
+  }
+}
+
+@media (width >= 1025px) {
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h1 {
+    font-size: 40px;
+    font-weight: 500;
+  }
+
+  body.grs-provider main > .section:has(> .default-content-wrapper > h1) .default-content-wrapper > h2 {
+    font-size: 26px;
+  }
+}
+
 /* ---- Blue Medicare Advantage (grs-provider): "Provider tools & resources" */
 
 /* selectors only ever compete with other themes' content rules (never on the same page) */
