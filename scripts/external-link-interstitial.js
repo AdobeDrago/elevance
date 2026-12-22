@@ -11,6 +11,14 @@ function isExternalLink(link) {
   return ['http:', 'https:'].includes(url.protocol) && url.origin !== window.location.origin;
 }
 
+function isRelativePdfLink(link) {
+  const href = link?.getAttribute('href')?.trim();
+  if (!href || /^([a-z][a-z\d+.-]*:|\/\/)/i.test(href)) return false;
+
+  const url = new URL(href, window.location.href);
+  return url.pathname.toLowerCase().endsWith('.pdf');
+}
+
 function createDialogContent(destination) {
   const title = document.createElement('h2');
   title.id = 'external-link-interstitial-title';
@@ -77,6 +85,12 @@ export default function decorateExternalLinks(doc) {
 
   doc.addEventListener('click', (event) => {
     const link = event.target.closest?.('a[href]');
+    if (isRelativePdfLink(link)) {
+      link.target = '_blank';
+      link.rel = 'noopener';
+      return;
+    }
+
     if (
       event.defaultPrevented
       || link?.closest(`.${INTERSTITIAL_CLASS}`)
